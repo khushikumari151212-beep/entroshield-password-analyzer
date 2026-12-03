@@ -1,4 +1,6 @@
 # EntroShield — Password Entropy & Pattern Risk Analyzer
+<img width="1361" height="585" alt="image" src="https://github.com/user-attachments/assets/971855c3-f79c-4a84-b3b8-5ff8a074f4b2" />
+
 
 A privacy-preserving Cyber Security web application built with **Python, Flask, SQLite, HTML5, CSS3, JavaScript, and Bootstrap 5** for evaluating credential strength, detecting predictable patterns, estimating offline brute-force crack times, and recording masked audit logs without storing plaintext passwords.
 
